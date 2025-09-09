@@ -18,6 +18,4 @@ This is a simple Todo application built with Angular (latest version) using a st
 
 ---
 
-## 📂 Project Structure
-
 
